@@ -1,0 +1,24 @@
+• ARP Table (often called an ARP cache):
+    - It is a lookup list stored on a network device—like your laptop, router, or switch—that maps IP addresses to MAC addresses on a local network. It bridges network-layer routing (Layer 3) and local hardware delivery (Layer 2) so devices don't have to broadcast "who has this IP?" before every single packet.
+    - It contains: 
+        • IP address: The logical address of a nearby device or default gateway.
+        • MAC address: The physical hardware address used to send frames directly across the local subnet.
+        • Interface: The local network adapter, port, or VLAN tied to the entry.
+        • Entry type / status: Whether it was learned dynamically, set manually as static, or belongs locally to the device itself.
+        • Expiration / timeout: How long a dynamic entry sticks around before refreshing
+
+• View all ARP entries/ table (fastest): arp -an
+
+• .zfill(n) pads a string with zeros on the left up to length n:
+• subprocess allows you to spawn new processes, connect to their input/output/error pipes,  and obtain their return codes. It is the standard replacement for older functions like os.system(); basically to run cmd/terminal code
+    -  Pass the command and its arguments as a list of strings
+    result = subprocess.run(
+        ["ls", "-l"],
+        capture_output=True,  # Captures stdout and stderr
+        text=True,  # Decodes bytes into a string
+        check=True,  # Raises CalledProcessError if exit code != 0
+    )
+• 
+•
+•
+•
